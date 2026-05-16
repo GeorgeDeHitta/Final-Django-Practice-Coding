@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+demo/
+env/
+
+# Django
+*.log
+staticfiles/
+
+# IDE (VS Code)
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# SQLite (NOT used in your project, but safe to ignore)
+db.sqlite3
